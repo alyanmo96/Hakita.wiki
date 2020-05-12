@@ -1,25 +1,13 @@
 This is the project diary, all important updates, meetings and progress will be posted here
 
 
-0.03.09 Fixing the code (logic side), by adding functions to short code + documentation to code
-So that it is more understandable and effective.
-.The test system 17.03.2020
-2020.03.18 Adding Files 1 - Forgot Password. 2-Password recovery. (Also send user email.
-2020.03.21 Obtain approval from the supervisor of the report, submission of report.
-2020.03.23 Getting started on the design. The existing design needs a lot of work. Alignment with the industrial manager.
-2020.03.29 Page of site use questions for example (unknown how to change a student's account to a teacher's account).
-2020.03.30 Adds a page of messages on the site (Logic + Design), and a page of student logs.
-2020.04.01 Getting started with the message side) on the site + SMS,) the side of the email
-Part of which is currently working is the password recovery side, EMAIL verification messages must be added
-Rate setting notifications, before starting a class at the beginning of the day and the lesson is set for another day, even an hour before.
-2020.04.10 Work on the side of site security. (User ID for example).
-2020.04.13 Some additions to teacher information on the site. Add gender / age / some prices to the same teacher.
-2020.04.15 Testing the site by others. Correction as per the comments.
-2020.04.20 Getting started with the online connection. Change the image used in the camera.
-2020.05.01 Work on payment through the site.
-2020.05.05 submitted by the site to the industrial manager. In order to receive comments and fix.
-2020.05.07 Correction according to the comments of the industrial manager. (It is unknown how long it will take him, hoping not much).
-2020.05.20 Getting started with an environment other than 000webhost. Knowledge of the environment and system installation.
+2020.05.15 Work on payment through the site.
+2020.05.19 submitted by the site to the industrial manager. In order to receive comments and fix.
+2020.05.20 Correction according to the comments of the industrial manager. (It is unknown how long it will take him, hoping not much).
+
+
+
+2020.05.23 Getting started with an environment other than http://infinityfree.net/. Knowledge of the environment and system installation.
 2020.05.25 Retesting the system on my part and on the part of the industrial manager.
 2020.06.01 Finishing site development and upload. True users start using the site, and get reviews from them.
 2020.06.02 Work and repair in line with the industry responsible for the comments of the users.
