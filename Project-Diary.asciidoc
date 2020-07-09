@@ -1,7 +1,6 @@
 This is the project diary, all important updates, meetings and progress will be posted here
 
 
-2020.05.15 Work on payment through the site.
 2020.05.19 submitted by the site to the industrial manager. In order to receive comments and fix.
 2020.05.20 Correction according to the comments of the industrial manager. (It is unknown how long it will take him, hoping not much).
 
@@ -12,5 +11,8 @@ This is the project diary, all important updates, meetings and progress will be 
 2020.06.01 Finishing site development and upload. True users start using the site, and get reviews from them.
 2020.06.02 Work and repair in line with the industry responsible for the comments of the users.
 The project is finished
+///////////////////////////////////////////////////////////////////////////////
+HERE WE ARE ---->http://hakita.rf.gd/Hakita.php
+
 
 
